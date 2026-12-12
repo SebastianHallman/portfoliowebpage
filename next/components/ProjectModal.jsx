@@ -179,6 +179,11 @@ export default function ProjectModal({
                 Article
               </a>
             )}
+            {project.links?.googlePlay && (
+              <a href={project.links.googlePlay} className={linkClassName} target='_blank' rel='noreferrer'>
+                Get it on Google Play
+              </a>
+            )}
             {project.links?.site && (
               <a href={project.links.site} className={linkClassName} target='_blank' rel='noreferrer'>
                 Project website
